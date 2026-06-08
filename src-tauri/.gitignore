@@ -1,0 +1,14 @@
+# Rust / Tauri
+/target/
+/src-tauri/target/
+/src-tauri/gen/
+
+
+# Generated schema (Tauri)
+gen/schemas/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
